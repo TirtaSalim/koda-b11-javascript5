@@ -1,4 +1,4 @@
-``` mermaid
+```mermaid
 
 flowchart TD
     A((Mulai)) --> B[/"nilai = [80, 92, 65, 88, 75]"/]
@@ -17,4 +17,4 @@ flowchart TD
     K --> L[/max, min, average/]
     L --> M(((Selesai)))
 
-    ```
+```
